@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://c8ns6680itl5n"]
+
+[ext_resource type="Script" uid="uid://dtihmrgudaxdx" path="res://scripts/climb_zone.gd" id="1_8hxrd"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_rkmpe"]
+size = Vector3(9, 6, 1.5)
+
+[node name="ClimbZone" type="Area3D" unique_id=807785903]
+script = ExtResource("1_8hxrd")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=908188385]
+shape = SubResource("BoxShape3D_rkmpe")
+debug_color = Color(0, 8.977314, 13.886573, 1)

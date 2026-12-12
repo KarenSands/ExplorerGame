@@ -1,0 +1,23 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://jmbcr2lw66f7"]
+
+[ext_resource type="Shader" uid="uid://drhhk3igku3kt" path="res://shaders/neon_checker.gdshader" id="1_shader"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_shader")
+shader_parameter/color_a = Color(0.99999994, 0.43021497, 0.8717543, 1)
+shader_parameter/color_b = Color(1, 1, 1, 1)
+shader_parameter/emission_a = 0.20000000298024
+shader_parameter/emission_b = 0.20000000298024
+shader_parameter/space_mode = 1
+shader_parameter/cell_size = 1.24999997392266
+shader_parameter/grid_offset = Vector3(0, 0, 0)
+shader_parameter/uv_scale = Vector2(1, 1)
+shader_parameter/triplanar_sharpness = 8.0
+shader_parameter/line_color = Color(1, 0.1, 0.85, 1)
+shader_parameter/line_width = 0.0
+shader_parameter/line_emission = 4.0
+shader_parameter/pulse_amount = 0.25
+shader_parameter/pulse_speed = 0.8
+shader_parameter/roughness_value = 0.4
+shader_parameter/specular_value = 0.4

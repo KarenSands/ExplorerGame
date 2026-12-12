@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://dahhcufobe1tf"]
+
+[ext_resource type="Script" uid="uid://sb51vidbqtvp" path="res://scripts/hud.gd" id="1_ahhtf"]
+
+[node name="Hud" type="CanvasLayer" unique_id=907783033]
+script = ExtResource("1_ahhtf")
+
+[node name="Label" type="Label" parent="." unique_id=85641006]
+offset_right = 1147.0
+offset_bottom = 643.0
+theme_override_font_sizes/font_size = 32
+
+[node name="Label2" type="Label" parent="." unique_id=611765019]
+offset_right = 1147.0
+offset_bottom = 643.0
+theme_override_font_sizes/font_size = 32
+text = "Ctrl para rodar
+C para interactuar 
+Shift para caminar"
+vertical_alignment = 1

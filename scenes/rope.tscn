@@ -1,0 +1,58 @@
+[gd_scene format=3 uid="uid://dhuh8l00n0ti3"]
+
+[ext_resource type="Script" uid="uid://bmy4c2l3smeb6" path="res://scripts/rope.gd" id="1_c500m"]
+
+[sub_resource type="Shader" id="Shader_icxtj"]
+code = "// Cuadrícula neón TRANSLÚCIDA: puertas, bloques especiales, campos de energía.
+// El alfa de base_color controla el relleno y el de line_color las líneas.
+// Requiere neon_grid.gdshaderinc en res://shaders/.
+shader_type spatial;
+// cull_disabled deja ver las aristas traseras a través de la caja.
+// Cámbialo a cull_back si prefieres ver solo la cara frontal.
+render_mode blend_mix, cull_disabled, depth_draw_opaque;
+
+#define NEON_TRANSLUCENT
+#include \"res://shaders/neon_grid.gdshaderinc\"
+"
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_ghbyf"]
+render_priority = 0
+shader = SubResource("Shader_icxtj")
+shader_parameter/line_color = Color(0.011764706, 0.6117647, 0.011764706, 1)
+shader_parameter/base_color = Color(0.011764706, 0.6117647, 0.011764706, 0.74509805)
+shader_parameter/emission_energy = 1.0000000149012
+shader_parameter/halo_strength = 0.3
+shader_parameter/halo_width = 4.0
+shader_parameter/space_mode = 2
+shader_parameter/cell_size = 1.0
+shader_parameter/line_width = 0.04
+shader_parameter/grid_offset = Vector3(0, 0, 0)
+shader_parameter/uv_scale = Vector2(1, 1)
+shader_parameter/triplanar_sharpness = 8.0
+shader_parameter/pulse_amount = 0.0
+shader_parameter/pulse_speed = 0.0
+shader_parameter/roughness_value = 0.6
+shader_parameter/specular_value = 0.3
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_bgro3"]
+top_radius = 0.05
+bottom_radius = 0.05
+height = 6.0
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_ouo6w"]
+radius = 0.8
+height = 6.0
+
+[node name="Rope" type="Node3D" unique_id=1215471479]
+script = ExtResource("1_c500m")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1314970936]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -3, 0)
+material_override = SubResource("ShaderMaterial_ghbyf")
+mesh = SubResource("CylinderMesh_bgro3")
+
+[node name="GrabArea" type="Area3D" parent="." unique_id=258717639]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="GrabArea" unique_id=580730060]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -3, 0)
+shape = SubResource("CapsuleShape3D_ouo6w")

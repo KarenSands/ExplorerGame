@@ -1,0 +1,117 @@
+[gd_scene format=3 uid="uid://cdcwm5mmd20bs"]
+
+[ext_resource type="Script" uid="uid://ciu6837m55725" path="res://scripts/hang_zone.gd" id="1_7jkeu"]
+[ext_resource type="Material" uid="uid://drjg2gj6mgnjd" path="res://shaders/materiales/neon_amarillo_boton.tres" id="2_hf11d"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_rkmpe"]
+size = Vector3(5, 1, 7)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_s8iqx"]
+top_radius = 0.04
+bottom_radius = 0.04
+height = 7.0
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_qqa6l"]
+top_radius = 0.04
+bottom_radius = 0.04
+height = 7.0
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_1x033"]
+top_radius = 0.04
+bottom_radius = 0.04
+height = 5.0
+
+[node name="HangZone" type="Area3D" unique_id=1965016316]
+script = ExtResource("1_7jkeu")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=110592925]
+visible = false
+shape = SubResource("BoxShape3D_rkmpe")
+debug_color = Color(0.8573588, 0.35458857, 0.22956514, 1)
+
+[node name="MeshInstance3D" type="Node3D" parent="." unique_id=1560078854]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="MeshInstance3D" unique_id=1732844235]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, -2.4548328, -0.0018636659, 0)
+material_override = ExtResource("2_hf11d")
+mesh = SubResource("CylinderMesh_s8iqx")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="MeshInstance3D" unique_id=1271709670]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 2.451105, -0.0018636659, 0)
+material_override = ExtResource("2_hf11d")
+mesh = SubResource("CylinderMesh_qqa6l")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="MeshInstance3D" unique_id=1850061376]
+transform = Transform3D(-4.371139e-08, 1, -4.371139e-08, 0, -4.371139e-08, -1, -1, -4.371139e-08, 1.9106855e-15, 0, 0, 0)
+material_override = ExtResource("2_hf11d")
+mesh = SubResource("CylinderMesh_1x033")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="MeshInstance3D" unique_id=2052087440]
+transform = Transform3D(-4.371139e-08, 1, -4.371139e-08, 0, -4.371139e-08, -1, -1, -4.371139e-08, 1.9106855e-15, 0, 0, -2.0197332)
+material_override = ExtResource("2_hf11d")
+mesh = SubResource("CylinderMesh_1x033")
+
+[node name="MeshInstance3D5" type="MeshInstance3D" parent="MeshInstance3D" unique_id=1678610421]
+transform = Transform3D(-4.371139e-08, 1, -4.371139e-08, 0, -4.371139e-08, -1, -1, -4.371139e-08, 1.9106855e-15, 0, 0, -1.5152273)
+material_override = ExtResource("2_hf11d")
+mesh = SubResource("CylinderMesh_1x033")
+
+[node name="MeshInstance3D6" type="MeshInstance3D" parent="MeshInstance3D" unique_id=640583352]
+transform = Transform3D(-4.371139e-08, 1, -4.371139e-08, 0, -4.371139e-08, -1, -1, -4.371139e-08, 1.9106855e-15, 0, 0, -3.009104)
+material_override = ExtResource("2_hf11d")
+mesh = SubResource("CylinderMesh_1x033")
+
+[node name="MeshInstance3D7" type="MeshInstance3D" parent="MeshInstance3D" unique_id=1925657178]
+transform = Transform3D(-4.371139e-08, 1, -4.371139e-08, 0, -4.371139e-08, -1, -1, -4.371139e-08, 1.9106855e-15, 0, 0, -2.5154948)
+material_override = ExtResource("2_hf11d")
+mesh = SubResource("CylinderMesh_1x033")
+
+[node name="MeshInstance3D8" type="MeshInstance3D" parent="MeshInstance3D" unique_id=610380424]
+transform = Transform3D(-4.371139e-08, 1, -4.371139e-08, 0, -4.371139e-08, -1, -1, -4.371139e-08, 1.9106855e-15, 0, 0, -1.00312)
+material_override = ExtResource("2_hf11d")
+mesh = SubResource("CylinderMesh_1x033")
+
+[node name="MeshInstance3D9" type="MeshInstance3D" parent="MeshInstance3D" unique_id=1186823992]
+transform = Transform3D(-4.371139e-08, 1, -4.371139e-08, 0, -4.371139e-08, -1, -1, -4.371139e-08, 1.9106855e-15, 0, 0, -0.5040624)
+material_override = ExtResource("2_hf11d")
+mesh = SubResource("CylinderMesh_1x033")
+
+[node name="MeshInstance3D10" type="MeshInstance3D" parent="MeshInstance3D" unique_id=1421807848]
+transform = Transform3D(-4.371139e-08, 1, -4.371139e-08, 0, -4.371139e-08, -1, -1, -4.371139e-08, 1.9106855e-15, 0, 0, 1.4797165)
+material_override = ExtResource("2_hf11d")
+mesh = SubResource("CylinderMesh_1x033")
+
+[node name="MeshInstance3D11" type="MeshInstance3D" parent="MeshInstance3D" unique_id=1331515161]
+transform = Transform3D(-4.371139e-08, 1, -4.371139e-08, 0, -4.371139e-08, -1, -1, -4.371139e-08, 1.9106855e-15, 0, 0, 1.9842224)
+material_override = ExtResource("2_hf11d")
+mesh = SubResource("CylinderMesh_1x033")
+
+[node name="MeshInstance3D12" type="MeshInstance3D" parent="MeshInstance3D" unique_id=1875332376]
+transform = Transform3D(-4.371139e-08, 1, -4.371139e-08, 0, -4.371139e-08, -1, -1, -4.371139e-08, 1.9106855e-15, 0, 0, 0.49034572)
+material_override = ExtResource("2_hf11d")
+mesh = SubResource("CylinderMesh_1x033")
+
+[node name="MeshInstance3D13" type="MeshInstance3D" parent="MeshInstance3D" unique_id=1998228638]
+transform = Transform3D(-4.371139e-08, 1, -4.371139e-08, 0, -4.371139e-08, -1, -1, -4.371139e-08, 1.9106855e-15, 0, 0, 0.9839549)
+material_override = ExtResource("2_hf11d")
+mesh = SubResource("CylinderMesh_1x033")
+
+[node name="MeshInstance3D14" type="MeshInstance3D" parent="MeshInstance3D" unique_id=850664619]
+transform = Transform3D(-4.371139e-08, 1, -4.371139e-08, 0, -4.371139e-08, -1, -1, -4.371139e-08, 1.9106855e-15, 0, 0, 2.4963298)
+material_override = ExtResource("2_hf11d")
+mesh = SubResource("CylinderMesh_1x033")
+
+[node name="MeshInstance3D15" type="MeshInstance3D" parent="MeshInstance3D" unique_id=1517016741]
+transform = Transform3D(-4.371139e-08, 1, -4.371139e-08, 0, -4.371139e-08, -1, -1, -4.371139e-08, 1.9106855e-15, 0, 0, 2.9953873)
+material_override = ExtResource("2_hf11d")
+mesh = SubResource("CylinderMesh_1x033")
+
+[node name="MeshInstance3D18" type="MeshInstance3D" parent="MeshInstance3D" unique_id=2098972091]
+transform = Transform3D(-4.371139e-08, 1, -4.371139e-08, 0, -4.371139e-08, -1, -1, -4.371139e-08, 1.9106855e-15, 0, 0, 3.45593)
+material_override = ExtResource("2_hf11d")
+mesh = SubResource("CylinderMesh_1x033")
+
+[node name="MeshInstance3D24" type="MeshInstance3D" parent="MeshInstance3D" unique_id=650157860]
+transform = Transform3D(-4.371139e-08, 1, -4.371139e-08, 0, -4.371139e-08, -1, -1, -4.371139e-08, 1.9106855e-15, 0, 0, -3.4529865)
+material_override = ExtResource("2_hf11d")
+mesh = SubResource("CylinderMesh_1x033")

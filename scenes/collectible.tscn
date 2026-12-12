@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://dj5tmy4ktejl8"]
+
+[ext_resource type="Script" uid="uid://b27uy0mughqnh" path="res://scripts/collectible.gd" id="1_bkg8t"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_rkmpe"]
+radius = 0.6
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_kqabn"]
+albedo_color = Color(0.8612184, 0.6637143, 7.70092e-07, 1)
+metallic = 0.85
+roughness = 0.25
+emission_enabled = true
+emission = Color(0.66918784, 0.4851876, 0.18074563, 1)
+emission_energy_multiplier = 0.4
+
+[sub_resource type="TorusMesh" id="TorusMesh_bgro3"]
+
+[node name="Collectible" type="Area3D" unique_id=1839413347]
+script = ExtResource("1_bkg8t")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1903869722]
+shape = SubResource("SphereShape3D_rkmpe")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="CollisionShape3D" unique_id=921729365]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_kqabn")
+mesh = SubResource("TorusMesh_bgro3")

@@ -1,0 +1,25 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://bsw3uy4nfl0qd"]
+
+[ext_resource type="Shader" uid="uid://cx7u1jim5ygn1" path="res://shaders/neon_grid_dual.gdshader" id="1_shader"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_shader")
+shader_parameter/line_color = Color(1, 0.2784314, 1, 1)
+shader_parameter/base_color = Color(0, 0, 0, 1)
+shader_parameter/emission_energy = 4.0
+shader_parameter/halo_strength = 0.3
+shader_parameter/halo_width = 4.0
+shader_parameter/top_line_color = Color(0, 1, 0.35, 1)
+shader_parameter/top_base_color = Color(0, 0, 0, 1)
+shader_parameter/top_threshold = 0.7
+shader_parameter/space_mode = 1
+shader_parameter/cell_size = 1.0
+shader_parameter/line_width = 0.04
+shader_parameter/grid_offset = Vector3(0, 0, 0)
+shader_parameter/uv_scale = Vector2(1, 1)
+shader_parameter/triplanar_sharpness = 8.0
+shader_parameter/pulse_amount = 0.0
+shader_parameter/pulse_speed = 1.0
+shader_parameter/roughness_value = 0.6
+shader_parameter/specular_value = 0.3

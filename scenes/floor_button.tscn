@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://cxxbj87o070uu"]
+
+[ext_resource type="Script" uid="uid://5ap0lcaea6ql" path="res://scripts/floor_button.gd" id="1_4clxj"]
+[ext_resource type="Material" uid="uid://drjg2gj6mgnjd" path="res://shaders/materiales/neon_amarillo_boton.tres" id="2_ojpvo"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_rkmpe"]
+size = Vector3(1.5, 0.1, 1.5)
+
+[sub_resource type="BoxMesh" id="BoxMesh_bgro3"]
+material = ExtResource("2_ojpvo")
+size = Vector3(2.5, 0.2, 2.5)
+
+[node name="FloorButton" type="Area3D" unique_id=461823074]
+script = ExtResource("1_4clxj")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1546722079]
+shape = SubResource("BoxShape3D_rkmpe")
+
+[node name="Visual" type="Node3D" parent="." unique_id=1483697860]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Visual" unique_id=1129616074]
+mesh = SubResource("BoxMesh_bgro3")

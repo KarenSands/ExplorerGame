@@ -1,0 +1,68 @@
+[gd_scene format=3 uid="uid://c8xihedt6iu5l"]
+
+[ext_resource type="Script" uid="uid://sa623ucvh88e" path="res://scripts/lever.gd" id="1_4kwec"]
+[ext_resource type="Material" uid="uid://drjg2gj6mgnjd" path="res://shaders/materiales/neon_amarillo_boton.tres" id="2_ncfea"]
+[ext_resource type="Shader" uid="uid://dqssq2ambwpjj" path="res://shaders/neon_grid.gdshader" id="2_qxmkn"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_rkmpe"]
+size = Vector3(2, 2, 2)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_neyqp"]
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_bgro3"]
+material = SubResource("StandardMaterial3D_neyqp")
+top_radius = 0.15
+bottom_radius = 0.15
+height = 1.0185547
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_8di2w"]
+render_priority = 0
+shader = ExtResource("2_qxmkn")
+shader_parameter/line_color = Color(0.018565714, 0.67362344, 0.017436808, 0.9529412)
+shader_parameter/base_color = Color(0.019079704, 0.73919314, 0.018945418, 0.8627451)
+shader_parameter/emission_energy = 1.90000002831228
+shader_parameter/halo_strength = 0.3
+shader_parameter/halo_width = 3.80000004172336
+shader_parameter/space_mode = 1
+shader_parameter/cell_size = 0.14999999850986
+shader_parameter/line_width = 0.02000000095
+shader_parameter/grid_offset = Vector3(0, 0, 0)
+shader_parameter/uv_scale = Vector2(1, 1)
+shader_parameter/triplanar_sharpness = 8.0
+shader_parameter/pulse_amount = 0.0
+shader_parameter/pulse_speed = 1.0
+shader_parameter/roughness_value = 0.6
+shader_parameter/specular_value = 0.3
+
+[sub_resource type="SphereMesh" id="SphereMesh_rkmpe"]
+material = ExtResource("2_ncfea")
+radius = 0.3
+height = 0.6
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_rkmpe"]
+top_radius = 0.6
+bottom_radius = 0.6
+height = 0.2
+
+[node name="Lever" type="Area3D" unique_id=24912095]
+script = ExtResource("1_4kwec")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=522554524]
+shape = SubResource("BoxShape3D_rkmpe")
+
+[node name="Handle" type="Node3D" parent="." unique_id=1255172659]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.48849338, 0)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Handle" unique_id=1429474631]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.88057226, 0)
+mesh = SubResource("CylinderMesh_bgro3")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="Handle" unique_id=426228487]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6204615, 0)
+material_override = SubResource("ShaderMaterial_8di2w")
+mesh = SubResource("SphereMesh_rkmpe")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="." unique_id=822239711]
+transform = Transform3D(-4.3711385e-08, 2.2198172, -4.3711385e-08, 0, -9.703129e-08, -0.99999994, -0.99999994, -9.703129e-08, 1.9106853e-15, 0, -0.5002154, 0)
+material_override = SubResource("ShaderMaterial_8di2w")
+mesh = SubResource("CylinderMesh_rkmpe")

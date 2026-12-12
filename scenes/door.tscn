@@ -1,0 +1,52 @@
+[gd_scene format=3 uid="uid://gqlv6861s61k"]
+
+[ext_resource type="Script" uid="uid://2xvjtwaux5qy" path="res://scripts/door.gd" id="1_hpvv5"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_rkmpe"]
+size = Vector3(5, 9, 0.15)
+
+[sub_resource type="Shader" id="Shader_hpvv5"]
+code = "// Cuadrícula neón TRANSLÚCIDA: puertas, bloques especiales, campos de energía.
+// El alfa de base_color controla el relleno y el de line_color las líneas.
+// Requiere neon_grid.gdshaderinc en res://shaders/.
+shader_type spatial;
+// cull_disabled deja ver las aristas traseras a través de la caja.
+// Cámbialo a cull_back si prefieres ver solo la cara frontal.
+render_mode blend_mix, cull_disabled, depth_draw_opaque;
+
+#define NEON_TRANSLUCENT
+#include \"res://shaders/neon_grid.gdshaderinc\"
+"
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_uvdjg"]
+render_priority = 0
+shader = SubResource("Shader_hpvv5")
+shader_parameter/line_color = Color(0.2, 0.6, 1, 1)
+shader_parameter/base_color = Color(0.050980393, 0.2509804, 0.6, 0.7372549)
+shader_parameter/emission_energy = 1.70000002533204
+shader_parameter/halo_strength = 0.5
+shader_parameter/halo_width = 4.0
+shader_parameter/space_mode = 1
+shader_parameter/cell_size = 2.49999994598266
+shader_parameter/line_width = 0.050000002375
+shader_parameter/grid_offset = Vector3(0, 0, 0)
+shader_parameter/uv_scale = Vector2(1, 1)
+shader_parameter/triplanar_sharpness = 8.0
+shader_parameter/pulse_amount = 0.0
+shader_parameter/pulse_speed = 1.0
+shader_parameter/roughness_value = 0.6
+shader_parameter/specular_value = 0.3
+
+[sub_resource type="BoxMesh" id="BoxMesh_bgro3"]
+size = Vector3(5, 10, 0.15)
+
+[node name="Door" type="AnimatableBody3D" unique_id=1629691529]
+script = ExtResource("1_hpvv5")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=821706476]
+shape = SubResource("BoxShape3D_rkmpe")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=422716320]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.50531006, 0)
+material_override = SubResource("ShaderMaterial_uvdjg")
+mesh = SubResource("BoxMesh_bgro3")

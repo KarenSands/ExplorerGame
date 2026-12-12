@@ -1,0 +1,376 @@
+[gd_scene format=3 uid="uid://2aqosw1ky3y4"]
+
+[ext_resource type="Environment" path="res://shaders/materiales/neon_entorno.tres" id="1_jv6qr"]
+[ext_resource type="PackedScene" uid="uid://dgir3lwuln4dq" path="res://scenes/player.tscn" id="2_s4n1i"]
+[ext_resource type="Shader" uid="uid://dqssq2ambwpjj" path="res://shaders/neon_grid.gdshader" id="3_nahcw"]
+[ext_resource type="Material" uid="uid://jmbcr2lw66f7" path="res://shaders/materiales/neon_meta_tablero.tres" id="4_bd38v"]
+[ext_resource type="Material" uid="uid://b4j30ho7p852v" path="res://shaders/materiales/neon_magenta_pared.tres" id="5_hmfq8"]
+[ext_resource type="Material" uid="uid://b32isn1opk5lq" path="res://shaders/materiales/neon_magenta_tunel_uv.tres" id="6_w18f3"]
+[ext_resource type="PackedScene" uid="uid://0be6j5ybjpl6" path="res://scenes/crumbling_tile.tscn" id="7_2f0ia"]
+[ext_resource type="Script" uid="uid://cfqh1d5yex5qv" path="res://scripts/kill_zone.gd" id="8_7gl6y"]
+[ext_resource type="Script" uid="uid://cgomosr585qk8" path="res://scripts/checkpoint.gd" id="9_k0yc4"]
+[ext_resource type="PackedScene" uid="uid://dj5tmy4ktejl8" path="res://scenes/collectible.tscn" id="10_kdtcx"]
+[ext_resource type="PackedScene" uid="uid://dahhcufobe1tf" path="res://scenes/hud.tscn" id="11_h62dc"]
+[ext_resource type="PackedScene" uid="uid://gqlv6861s61k" path="res://scenes/door.tscn" id="12_sgbmw"]
+[ext_resource type="PackedScene" uid="uid://cxxbj87o070uu" path="res://scenes/floor_button.tscn" id="13_1kuc5"]
+[ext_resource type="PackedScene" uid="uid://c8xihedt6iu5l" path="res://scenes/lever.tscn" id="14_2w4yp"]
+[ext_resource type="PackedScene" uid="uid://b4uykmtmyqmg7" path="res://scenes/moving_platform.tscn" id="15_to7hb"]
+[ext_resource type="Shader" uid="uid://j448lcno2cm0" path="res://shaders/neon_grid_translucent.gdshader" id="16_t44gk"]
+[ext_resource type="PackedScene" uid="uid://cx1tjvab1grai" path="res://scenes/push_box.tscn" id="17_08ru7"]
+[ext_resource type="PackedScene" uid="uid://c8ns6680itl5n" path="res://scenes/climb_zone.tscn" id="18_j41g5"]
+[ext_resource type="PackedScene" uid="uid://cdcwm5mmd20bs" path="res://scenes/hang_zone.tscn" id="19_hs7eq"]
+[ext_resource type="PackedScene" uid="uid://dhuh8l00n0ti3" path="res://scenes/rope.tscn" id="20_swueb"]
+[ext_resource type="PackedScene" uid="uid://t064wbh3l6hu" path="res://assets/pared_curva.glb" id="21_xp532"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_lt4wf"]
+render_priority = 0
+shader = ExtResource("3_nahcw")
+shader_parameter/line_color = Color(0, 0.7294118, 0, 1)
+shader_parameter/base_color = Color(0, 0, 0, 1)
+shader_parameter/emission_energy = 4.0
+shader_parameter/halo_strength = 0.3
+shader_parameter/halo_width = 4.0
+shader_parameter/space_mode = 1
+shader_parameter/cell_size = 1.99999995715866
+shader_parameter/line_width = 0.04
+shader_parameter/grid_offset = Vector3(0, 0, 0)
+shader_parameter/uv_scale = Vector2(1, 1)
+shader_parameter/triplanar_sharpness = 8.0
+shader_parameter/pulse_amount = 0.0
+shader_parameter/pulse_speed = 1.0
+shader_parameter/roughness_value = 0.6
+shader_parameter/specular_value = 0.3
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_i5tuv"]
+render_priority = 0
+shader = ExtResource("3_nahcw")
+shader_parameter/line_color = Color(0, 0.7294118, 0, 1)
+shader_parameter/base_color = Color(0, 0, 0, 1)
+shader_parameter/emission_energy = 4.0
+shader_parameter/halo_strength = 0.3
+shader_parameter/halo_width = 4.0
+shader_parameter/space_mode = 1
+shader_parameter/cell_size = 1.99999995715866
+shader_parameter/line_width = 0.04
+shader_parameter/grid_offset = Vector3(0, 0, 0)
+shader_parameter/uv_scale = Vector2(1, 1)
+shader_parameter/triplanar_sharpness = 8.0
+shader_parameter/pulse_amount = 0.0
+shader_parameter/pulse_speed = 1.0
+shader_parameter/roughness_value = 0.6
+shader_parameter/specular_value = 0.3
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_rkmpe"]
+size = Vector3(200, 1, 200)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_bgro3"]
+size = Vector3(3, 3, 3)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_uhu2c"]
+render_priority = 0
+shader = ExtResource("3_nahcw")
+shader_parameter/line_color = Color(0, 0.7294118, 0, 1)
+shader_parameter/base_color = Color(0, 0, 0, 1)
+shader_parameter/emission_energy = 4.0
+shader_parameter/halo_strength = 0.3
+shader_parameter/halo_width = 4.0
+shader_parameter/space_mode = 1
+shader_parameter/cell_size = 1.53999996744058
+shader_parameter/line_width = 0.04
+shader_parameter/grid_offset = Vector3(-0.68, 0, 0)
+shader_parameter/uv_scale = Vector2(1, 1)
+shader_parameter/triplanar_sharpness = 8.0
+shader_parameter/pulse_amount = 0.0
+shader_parameter/pulse_speed = 1.0
+shader_parameter/roughness_value = 0.6
+shader_parameter/specular_value = 0.3
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_5nfov"]
+render_priority = 0
+shader = ExtResource("16_t44gk")
+shader_parameter/line_color = Color(1, 0.9, 0.1, 1)
+shader_parameter/base_color = Color(0.99215686, 0.9254902, 0, 0.61960787)
+shader_parameter/emission_energy = 2.0000000298024
+shader_parameter/halo_strength = 0.3
+shader_parameter/halo_width = 4.0
+shader_parameter/space_mode = 1
+shader_parameter/cell_size = 1.49999996833466
+shader_parameter/line_width = 0.025
+shader_parameter/grid_offset = Vector3(0, 0, 0)
+shader_parameter/uv_scale = Vector2(1, 1)
+shader_parameter/triplanar_sharpness = 8.0
+shader_parameter/pulse_amount = 0.0
+shader_parameter/pulse_speed = 1.0
+shader_parameter/roughness_value = 0.6
+shader_parameter/specular_value = 0.3
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_eukwx"]
+render_priority = 0
+shader = ExtResource("3_nahcw")
+shader_parameter/line_color = Color(1, 0.1, 0.85, 1)
+shader_parameter/base_color = Color(0, 0, 0, 1)
+shader_parameter/emission_energy = 4.0
+shader_parameter/halo_strength = 0.3
+shader_parameter/halo_width = 4.0
+shader_parameter/space_mode = 1
+shader_parameter/cell_size = 2.45999994687674
+shader_parameter/line_width = 0.04
+shader_parameter/grid_offset = Vector3(0, 0, 0)
+shader_parameter/uv_scale = Vector2(1, 1)
+shader_parameter/triplanar_sharpness = 8.0
+shader_parameter/pulse_amount = 0.0
+shader_parameter/pulse_speed = 1.0
+shader_parameter/roughness_value = 0.6
+shader_parameter/specular_value = 0.3
+
+[node name="Node3D" type="Node3D" unique_id=1169020075]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=38750477]
+environment = ExtResource("1_jv6qr")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1130912625]
+transform = Transform3D(1, 0, 0, 0, 0.64278764, 0.76604444, 0, -0.76604444, 0.64278764, 0, 0, 0)
+shadow_enabled = true
+
+[node name="Player" parent="." unique_id=1916842451 instance=ExtResource("2_s4n1i")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.21999502, -0.6810944)
+push_speed = 0.6
+push_reach = 0.6
+
+[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=998312642]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 13.806779)
+material_override = SubResource("ShaderMaterial_lt4wf")
+use_collision = true
+size = Vector3(40, 1, 60)
+
+[node name="CSGBox3D11" type="CSGBox3D" parent="." unique_id=609880308]
+transform = Transform3D(0.30463803, 0, 0, 0, 1, 0, 0, 0, 0.3145659, 31.181194, -1.046072, -4.2037907)
+material_override = ExtResource("4_bd38v")
+use_collision = true
+size = Vector3(40, 1, 60)
+
+[node name="CSGBox3D4" type="CSGBox3D" parent="." unique_id=909822952]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.5381158, 0, -1, -76.283356)
+material_override = SubResource("ShaderMaterial_i5tuv")
+use_collision = true
+size = Vector3(40, 1, 100)
+
+[node name="CSGBox3D5" type="CSGBox3D" parent="." unique_id=1450861284]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.5381158, 0, -1, -159.14743)
+material_override = SubResource("ShaderMaterial_i5tuv")
+use_collision = true
+size = Vector3(40, 1, 100)
+
+[node name="CSGBox3D8" type="CSGBox3D" parent="." unique_id=851106411]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.15245825, -1.9073486e-06, 8.402908, -216.06627)
+material_override = SubResource("ShaderMaterial_i5tuv")
+use_collision = true
+size = Vector3(40, 1, 100)
+
+[node name="CSGBox3D10" type="CSGBox3D" parent="." unique_id=1513264857]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.15245825, -1.9073486e-06, 8.402908, -250.94063)
+material_override = SubResource("ShaderMaterial_i5tuv")
+use_collision = true
+size = Vector3(40, 1, 100)
+
+[node name="CSGBox3D9" type="CSGBox3D" parent="." unique_id=186155889]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.15245825, -1.9073486e-06, 8.402908, -187.50816)
+material_override = SubResource("ShaderMaterial_i5tuv")
+use_collision = true
+size = Vector3(40, 1, 100)
+
+[node name="escaleras1" type="CSGBox3D" parent="." unique_id=447324231]
+transform = Transform3D(6.013423, 0, 0, 0, 2.8894682, 0, 0, 0, 3.876967, 0, 0.22030914, -15.605705)
+material_override = ExtResource("5_hmfq8")
+use_collision = true
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="escaleras1" unique_id=889008902]
+transform = Transform3D(1, 0, 0, 0, 0.49912465, 0, 0, 0, 1, 0, 0.6564912, -0.8660648)
+material_override = ExtResource("6_w18f3")
+use_collision = true
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="escaleras1/CSGBox3D2" unique_id=1564800166]
+transform = Transform3D(1, 0, 0, 0, 0.9171905, 0, 0, 0, 1, 0, 0.6564913, -0.9346552)
+use_collision = true
+
+[node name="escalera2" type="CSGBox3D" parent="." unique_id=1135738717]
+transform = Transform3D(-6.0134234, 0, 3.3893522e-07, 0, 2.8894684, 0, -5.2571016e-07, 0, -3.8769672, 0, 0.22030914, -51.12247)
+material_override = ExtResource("5_hmfq8")
+use_collision = true
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="escalera2" unique_id=1264307604]
+transform = Transform3D(1, 0, 0, 0, 0.49912465, 0, 0, 0, 1, 0, 0.6564912, -0.8660648)
+use_collision = true
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="escalera2/CSGBox3D2" unique_id=1342100870]
+transform = Transform3D(1, 0, 0, 0, 0.9171905, 0, 0, 0, 1, 0, 0.6564913, -0.9346552)
+use_collision = true
+
+[node name="CrumblingTile" parent="." unique_id=1041537660 instance=ExtResource("7_2f0ia")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.031092644, 3.574, -26.013)
+shake_time = 0.3
+
+[node name="CrumblingTile2" parent="." unique_id=965996600 instance=ExtResource("7_2f0ia")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.031092644, 3.574, -28.989073)
+shake_time = 0.3
+
+[node name="CrumblingTile3" parent="." unique_id=1064895947 instance=ExtResource("7_2f0ia")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.031092644, 3.574, -31.921879)
+
+[node name="CrumblingTile4" parent="." unique_id=1894883350 instance=ExtResource("7_2f0ia")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.031092644, 3.574, -34.899223)
+shake_time = 0.3
+
+[node name="CrumblingTile5" parent="." unique_id=1543153384 instance=ExtResource("7_2f0ia")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.031092644, 3.574, -37.878883)
+shake_time = 0.3
+
+[node name="CrumblingTile6" parent="." unique_id=1823390037 instance=ExtResource("7_2f0ia")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.031092644, 3.574, -40.861755)
+shake_time = 0.3
+
+[node name="killzone" type="Area3D" parent="." unique_id=1234545892]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -13.047546)
+script = ExtResource("8_7gl6y")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="killzone" unique_id=1001247573]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8081455, -30, -36.765434)
+shape = SubResource("BoxShape3D_rkmpe")
+debug_color = Color(0.50982416, 0.9037872, 0.9999997, 0.41960785)
+
+[node name="killzone2" type="Area3D" parent="." unique_id=451102889]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -209.3523)
+script = ExtResource("8_7gl6y")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="killzone2" unique_id=998485235]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8081455, -30, -36.765434)
+shape = SubResource("BoxShape3D_rkmpe")
+debug_color = Color(0.50982416, 0.9037872, 0.9999997, 0.41960785)
+
+[node name="checkpoint2" type="Area3D" parent="." unique_id=1751235218]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.65448, -18.675459)
+script = ExtResource("9_k0yc4")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="checkpoint2" unique_id=1769587514]
+shape = SubResource("BoxShape3D_bgro3")
+debug_color = Color(0, 0.6, 0.69803923, 0.85882354)
+
+[node name="checkpoint3" type="Area3D" parent="." unique_id=1902922569]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1565919, -98.54446)
+script = ExtResource("9_k0yc4")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="checkpoint3" unique_id=1007320384]
+shape = SubResource("BoxShape3D_bgro3")
+debug_color = Color(0, 0.6, 0.69803923, 0.85882354)
+
+[node name="checkpoint" type="Area3D" parent="." unique_id=184252749]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.0315895, -54.313652)
+script = ExtResource("9_k0yc4")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="checkpoint" unique_id=1867020412]
+shape = SubResource("BoxShape3D_bgro3")
+debug_color = Color(0, 0.6, 0.69803923, 0.85882354)
+
+[node name="Collectible" parent="." unique_id=772140849 instance=ExtResource("10_kdtcx")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 4.943748, -28.776848)
+
+[node name="Collectible2" parent="." unique_id=1839413347 instance=ExtResource("10_kdtcx")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 4.943748, -35.875153)
+
+[node name="Collectible3" parent="." unique_id=1071190911 instance=ExtResource("10_kdtcx")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.40650964, 0.8367996, -57.075676)
+
+[node name="Hud" parent="." unique_id=907783033 instance=ExtResource("11_h62dc")]
+
+[node name="Door" parent="." unique_id=1629691529 instance=ExtResource("12_sgbmw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.019538403, 2.5119553, -66.84689)
+
+[node name="MeshInstance3D5" type="CSGBox3D" parent="." unique_id=1012342266]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.416285, 2.4933536, -66.84362)
+material_override = SubResource("ShaderMaterial_uhu2c")
+use_collision = true
+size = Vector3(20, 6, 0.15)
+
+[node name="MeshInstance3D4" type="CSGBox3D" parent="." unique_id=1047757995]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.4924755, 2.4933536, -66.84362)
+material_override = SubResource("ShaderMaterial_uhu2c")
+use_collision = true
+size = Vector3(20, 6, 0.15)
+
+[node name="FloorButton" parent="." unique_id=461823074 node_paths=PackedStringArray("targets") instance=ExtResource("13_1kuc5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.09194517, -0.44095978, -63.321514)
+targets = [NodePath("../Door")]
+stay_pressed = true
+
+[node name="Door2" parent="." unique_id=567143077 instance=ExtResource("12_sgbmw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.039076805, 2.5060134, -86.908195)
+
+[node name="MeshInstance3D2" type="CSGBox3D" parent="." unique_id=1905178108]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.523077, 2.5251446, -86.9052)
+material_override = SubResource("ShaderMaterial_uhu2c")
+use_collision = true
+size = Vector3(20, 6, 0.15)
+
+[node name="MeshInstance3D3" type="CSGBox3D" parent="." unique_id=172004152]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.4239235, 2.5251446, -86.9052)
+material_override = SubResource("ShaderMaterial_uhu2c")
+use_collision = true
+size = Vector3(20, 6, 0.15)
+
+[node name="Lever" parent="." unique_id=24912095 node_paths=PackedStringArray("targets") instance=ExtResource("14_2w4yp")]
+transform = Transform3D(0.9957753, 0, -0.091823116, 0, 1, 0, 0.091823116, 0, 0.9957753, 1.8946488, 1.1920929e-07, -84.38642)
+targets = [NodePath("../Door2")]
+
+[node name="MovingPlatform" parent="." unique_id=1872877779 instance=ExtResource("15_to7hb")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, -0.6223844, -104.219246)
+travel = Vector3(0, 0, -26)
+duration = 6.0
+start_delay = 2.0
+
+[node name="MeshInstance3D6" type="CSGBox3D" parent="." unique_id=85149767]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.07887936, 1.804225, -5.0850077)
+material_override = SubResource("ShaderMaterial_5nfov")
+use_collision = true
+size = Vector3(42, 0.5, 0.5)
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="." unique_id=243395283]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.48260176, 8.517653)
+use_collision = true
+size = Vector3(40, 1, 1.035)
+
+[node name="CSGBox3D3" type="CSGBox3D" parent="." unique_id=943679545]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.249397, 17.421392)
+use_collision = true
+size = Vector3(40, 2.5, 1.035)
+
+[node name="CSGBox3D6" type="CSGBox3D" parent="." unique_id=768293609]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.9924266, 26.368675)
+use_collision = true
+size = Vector3(40, 4, 1.035)
+
+[node name="PushBox" parent="." unique_id=1610809015 instance=ExtResource("17_08ru7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18.594715, 0, 0)
+
+[node name="CSGBox3D7" type="CSGBox3D" parent="." unique_id=2026734689]
+transform = Transform3D(-4.3711385e-08, 0, 0.99999994, 0, 1, 0, -0.99999994, 0, -4.3711385e-08, 0.23585318, 4.507477, -176.26854)
+material_override = SubResource("ShaderMaterial_eukwx")
+use_collision = true
+size = Vector3(9.995996, 10, 42.365)
+
+[node name="ClimbZone" parent="." unique_id=807785903 instance=ExtResource("18_j41g5")]
+transform = Transform3D(4.935, 0, 0, 0, 1.825, 0, 0, 0, 1, 0.34615707, 4.3059154, -171.05687)
+
+[node name="HangZone" parent="." unique_id=1965016316 instance=ExtResource("19_hs7eq")]
+transform = Transform3D(7.868, 0, 0, 0, 3, 0, 0, 0, 3.28, -0.19348335, 12.682283, -233.52296)
+
+[node name="Rope" parent="." unique_id=1215471479 instance=ExtResource("20_swueb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.114206314, 14.038887, -201.75731)
+
+[node name="pared_curva" parent="." unique_id=1946995676 instance=ExtResource("21_xp532")]
+transform = Transform3D(8, 0, 0, 0, 8, 0, 0, 0, 8, -26.901257, 6.464642, -1.0614557)
+
+[node name="Plane" parent="pared_curva" index="0" unique_id=183382569]
+transform = Transform3D(0.71, 0, 0, 0, 0.71, 0, 0, 0, 2.167, 0.34797108, -0.026254235, -3.9645352)
+material_override = ExtResource("6_w18f3")
+
+[editable path="pared_curva"]
