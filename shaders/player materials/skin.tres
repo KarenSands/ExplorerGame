@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dxf3h4q0sr5rp"]
+
+[ext_resource type="Texture2D" uid="uid://c3b01qkye32il" path="res://shaders/player materials/textures/young_lightskinned_female_diffuse2.png" id="1_icaqp"]
+
+[resource]
+albedo_texture = ExtResource("1_icaqp")

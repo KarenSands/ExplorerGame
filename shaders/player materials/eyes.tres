@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cr4vd5mu0vx82"]
+
+[ext_resource type="Texture2D" uid="uid://cmch7i0ixdvs0" path="res://shaders/player materials/textures/makehuman_eye_diffuse_blue.png" id="1_g86lm"]
+
+[resource]
+albedo_texture = ExtResource("1_g86lm")

@@ -1,0 +1,10 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bxa0sm2ksxbdy"]
+
+[ext_resource type="Texture2D" uid="uid://cvrmbxgw21d0f" path="res://shaders/player materials/textures/hat.png" id="1_81d1a"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_0lmuq"]
+
+[resource]
+albedo_texture = ExtResource("1_81d1a")
+normal_enabled = true
+normal_texture = SubResource("CompressedTexture2D_0lmuq")

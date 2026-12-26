@@ -1,0 +1,10 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://ydtge67bus8k"]
+
+[ext_resource type="Texture2D" uid="uid://blx034mkjfejv" path="res://shaders/player materials/textures/shortjeans.png" id="1_aqaph"]
+[ext_resource type="Texture2D" uid="uid://uxdwmv1aedun" path="res://shaders/player materials/textures/shortjeans_normals.png" id="2_plsff"]
+
+[resource]
+albedo_texture = ExtResource("1_aqaph")
+normal_enabled = true
+normal_scale = 8.1
+normal_texture = ExtResource("2_plsff")

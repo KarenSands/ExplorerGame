@@ -314,8 +314,8 @@ shader_parameter/specular_value = 0.3
 [sub_resource type="BoxMesh" id="BoxMesh_ir5sq"]
 size = Vector3(5, 5, 5)
 
-[sub_resource type="BoxShape3D" id="BoxShape3D_m7mxw"]
-size = Vector3(10, 2.4829102, 17.5)
+[sub_resource type="BoxShape3D" id="BoxShape3D_gnnbd"]
+size = Vector3(10, 2.9554443, 17.5)
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_ir5sq"]
 render_priority = 0
@@ -427,6 +427,9 @@ size = Vector3(10, 2.5141602, 12.609619)
 
 [sub_resource type="BoxMesh" id="BoxMesh_pml3f"]
 size = Vector3(10, 2.5, 12.5703125)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_m7mxw"]
+size = Vector3(10, 2.4829102, 17.5)
 
 [sub_resource type="BoxMesh" id="BoxMesh_eo8vg"]
 size = Vector3(10, 2.5, 17.5)
@@ -589,12 +592,15 @@ transform = Transform3D(1, 0, 0, 0, 0.64278764, 0.76604444, 0, -0.76604444, 0.64
 shadow_enabled = true
 
 [node name="Player" parent="world" unique_id=1916842451 instance=ExtResource("2_ji5fh")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 22.635513, -130.42961)
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 0, 19.030058, -165.53539)
+roll_speed = 7.095
+roll_duration = 1.0
 push_speed = 0.6
 push_reach = 0.6
-camera_height = 1.0
+climb_reach = 1.19
+climb_top_check = 2.765
 camera_distance = 4.5
-camera_pitch_deg = -21.756
+camera_pitch_deg = -10.852000000000004
 
 [node name="Hud" parent="world" unique_id=907783033 instance=ExtResource("3_ir5sq")]
 
@@ -815,8 +821,8 @@ mesh = SubResource("BoxMesh_ir5sq")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.056162834, 17.150011, -126.84343)
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="2/piso5" unique_id=826182882]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.052381516, 0.018493652, -5.822006)
-shape = SubResource("BoxShape3D_m7mxw")
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.052381516, 0.024658203, -5.822006)
+shape = SubResource("BoxShape3D_gnnbd")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="2/piso5" unique_id=998973111]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.052381516, 0.018493652, -5.844467)
@@ -855,7 +861,7 @@ material_override = SubResource("ShaderMaterial_52uh0")
 mesh = SubResource("BoxMesh_gnnbd")
 
 [node name="HangZone" parent="3" unique_id=1965016316 instance=ExtResource("16_gewae")]
-transform = Transform3D(-0.34482756, 0, 4.521867e-08, 0, 0.34482756, 0, -3.014578e-08, 0, -0.51724136, 1.2550522, 1.2947733, 8.441582)
+transform = Transform3D(-0.34482753, 0, 4.5218666e-08, 0, 0.34482753, 0, -3.0145777e-08, 0, -0.51724136, 1.2550522, 1.4875519, 8.44158)
 
 [node name="killzone3" type="Area3D" parent="3/HangZone" unique_id=1957637005]
 transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.33333334, 0.005158663, -7.5951624, -2.406643)
@@ -1043,7 +1049,7 @@ targets = [NodePath("../puerta1/Door")]
 
 [node name="MovingPlatform" parent="3" unique_id=1872877779 instance=ExtResource("21_vetrw")]
 transform = Transform3D(-0.17241378, 0, 1.507289e-08, 0, 0.17241378, 0, -1.507289e-08, 0, -0.17241378, 1.252847, 0.58993125, 25.124651)
-travel = Vector3(0, 0, -12.5)
+travel = Vector3(0, 0, 27.3)
 
 [node name="piso11" type="StaticBody3D" parent="3" unique_id=1666119274]
 transform = Transform3D(-0.17241378, 0, 1.507289e-08, 0, 0.17241378, 0, -1.507289e-08, 0, -0.17241378, 1.2435886, -0.53666544, 26.21221)

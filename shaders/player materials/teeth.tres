@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://kd820i7ssm65"]
+
+[ext_resource type="Texture2D" uid="uid://dykqeqp1mjuwp" path="res://shaders/player materials/textures/teeth.png" id="1_mpnux"]
+
+[resource]
+albedo_texture = ExtResource("1_mpnux")

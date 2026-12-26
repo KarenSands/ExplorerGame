@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://brkgtc3nve1q1"]
+
+[ext_resource type="Shader" uid="uid://dqssq2ambwpjj" path="res://shaders/neon_grid.gdshader" id="1_5vv7l"]
+[ext_resource type="PackedScene" uid="uid://d4augvwcu6s51" path="res://assets/personaje/personaje.fbx" id="2_teo8k"]
+[ext_resource type="PackedScene" uid="uid://dgir3lwuln4dq" path="res://scenes/player.tscn" id="3_teo8k"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_i4m4g"]
+render_priority = 0
+shader = ExtResource("1_5vv7l")
+shader_parameter/line_color = Color(0, 0.7294118, 0, 1)
+shader_parameter/base_color = Color(0, 0, 0, 1)
+shader_parameter/emission_energy = 4.0
+shader_parameter/halo_strength = 0.3
+shader_parameter/halo_width = 4.0
+shader_parameter/space_mode = 1
+shader_parameter/cell_size = 2.49999994598266
+shader_parameter/line_width = 0.04
+shader_parameter/grid_offset = Vector3(0, 1.25, 0)
+shader_parameter/uv_scale = Vector2(1, 1)
+shader_parameter/triplanar_sharpness = 8.0
+shader_parameter/pulse_amount = 0.0
+shader_parameter/pulse_speed = 1.0
+shader_parameter/roughness_value = 0.6
+shader_parameter/specular_value = 0.3
+
+[node name="PlayerTest" type="Node3D" unique_id=1993468748]
+
+[node name="piso2" type="CSGBox3D" parent="." unique_id=1694032587]
+transform = Transform3D(0.251, 0, 0, 0, 1, 0, 0, 0, 1.189, 27.622967, -0.72079754, -12.797838)
+material_override = SubResource("ShaderMaterial_i4m4g")
+use_collision = true
+size = Vector3(260.11798, 2.5, 63.097)
+
+[node name="personaje" parent="." unique_id=852415638 instance=ExtResource("2_teo8k")]
+transform = Transform3D(1.855, 0, 0, 0, 1.855, 0, 0, 0, 1.855, 32.193527, 0.5982389, -8.873922)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1874810033]
+transform = Transform3D(0.98029244, -0.13521567, -0.14402631, 0.01199133, -0.68698287, 0.72657466, -0.1971879, -0.7139827, -0.67182267, 0, 0, 0)
+shadow_enabled = true
+
+[node name="Player" parent="." unique_id=1916842451 instance=ExtResource("3_teo8k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.21999502, -0.6810944)
+push_speed = 0.6
+push_reach = 0.6

@@ -1,0 +1,125 @@
+[remap]
+
+importer="scene"
+importer_version=1
+type="PackedScene"
+uid="uid://d4augvwcu6s51"
+path="res://.godot/imported/personaje.fbx-d4521defac00e110de53d02968d1e5d9.scn"
+
+[deps]
+
+source_file="res://assets/personaje/personaje.fbx"
+dest_files=["res://.godot/imported/personaje.fbx-d4521defac00e110de53d02968d1e5d9.scn"]
+
+[params]
+
+nodes/root_type=""
+nodes/root_name=""
+nodes/root_script=null
+mesh_library/use_node_names_as_mesh_names=false
+array_mesh/deduplicate_surfaces=true
+nodes/apply_root_scale=true
+nodes/root_scale=1.0
+nodes/import_as_skeleton_bones=false
+nodes/use_name_suffixes=true
+nodes/use_node_type_suffixes=true
+meshes/ensure_tangents=true
+meshes/generate_lods=true
+meshes/create_shadow_meshes=true
+meshes/light_baking=1
+meshes/lightmap_texel_size=0.2
+meshes/force_disable_compression=false
+skins/use_named_skins=true
+animation/import=true
+animation/fps=30
+animation/trimming=true
+animation/remove_immutable_tracks=true
+animation/import_rest_as_RESET=false
+import_script/path=""
+materials/extract=0
+materials/extract_format=0
+materials/extract_path=""
+_subresources={
+"materials": {
+"Human.body": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://shaders/player materials/skin.tres",
+"use_external/path": "uid://dxf3h4q0sr5rp"
+},
+"Human.elvs_lara_tank1": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://shaders/player materials/tank.tres",
+"use_external/path": "uid://8rcigvnvqic5"
+},
+"Human.eyelashes01.001": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://shaders/player materials/eyelashes1.tres",
+"use_external/path": "uid://dw0g5hs1uqobd"
+},
+"Human.eyelashes02.002": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://shaders/player materials/eyelashes2.tres",
+"use_external/path": "uid://draval3yebivg"
+},
+"Human.mindfront_fishing_hat_01": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://shaders/player materials/hat.tres",
+"use_external/path": "uid://bxa0sm2ksxbdy"
+},
+"Human.ponytail01": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://shaders/player materials/ponytail.tres",
+"use_external/path": "uid://dm4cgtu0htsle"
+},
+"Human.punkduck_female_short_jeans": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://shaders/player materials/short.tres",
+"use_external/path": "uid://ydtge67bus8k"
+},
+"Human.punkduck_tennis_shoes": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://shaders/player materials/shoes.tres",
+"use_external/path": "uid://dqkhnsuw1rttp"
+},
+"Human.punkduck_tennis_shoes.001": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://shaders/player materials/socks.tres",
+"use_external/path": "uid://ci8ol8ro6msj1"
+},
+"Human.punkduck_tennis_shoes.002": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://shaders/player materials/shoeslaces.tres",
+"use_external/path": "uid://mx05fh7rkdyy"
+},
+"Human.teeth_base": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://shaders/player materials/teeth.tres",
+"use_external/path": "uid://kd820i7ssm65"
+},
+"makeskinmaterial.004": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://shaders/player materials/eyes.tres",
+"use_external/path": "uid://cr4vd5mu0vx82"
+},
+"makeskinmaterial.006": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://shaders/player materials/eyebrows.tres",
+"use_external/path": "uid://nr643tup1il5"
+}
+},
+"meshes": {
+"eyelashes01_002": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "",
+"save_to_file/path": ""
+}
+}
+}
+fbx/importer=0
+fbx/allow_geometry_helper_nodes=false
+fbx/embedded_image_handling=1
+fbx/naming_version=2

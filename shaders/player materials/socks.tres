@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://ci8ol8ro6msj1"]
+
+[ext_resource type="Texture2D" uid="uid://h1bijxgem6e6" path="res://shaders/player materials/textures/socks.png" id="1_rpdjw"]
+[ext_resource type="Texture2D" uid="uid://c2k33cl143wcs" path="res://shaders/player materials/textures/tennisshoes_normals.png" id="2_ndkf5"]
+
+[resource]
+albedo_texture = ExtResource("1_rpdjw")
+normal_enabled = true
+normal_texture = ExtResource("2_ndkf5")
